@@ -76,16 +76,6 @@ number, year and the cover art you see in Spotify.
    (on Windows: edit `launch.bat` and add `--password <your-password>` after
    `main.py`, or leave it empty if OBS has no password)
 
-**Spotify (Windows only)**
-
-SkyRecorder reads your playback through the Spotify Web API, so Windows asks
-for API credentials once:
-
-1. Go to <https://developer.spotify.com/dashboard/> and click **Create App**
-2. Name: `SkyRecorder` — Redirect URI: `http://localhost:8888/callback`
-3. Copy the **Client ID** and **Client Secret** when SkyRecorder asks for them
-
-On Linux nothing is needed — playback is read directly from the Spotify app.
 
 ## Use
 
